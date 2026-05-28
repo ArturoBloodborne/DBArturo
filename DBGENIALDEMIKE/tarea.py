@@ -39,7 +39,7 @@ def select_02():
     """Mostrar nombre, apellido y email de estudiantes nacidos después del 2001."""
     conn = conectar()
     cursor = conn.cursor()
-    cursor.execute("")  # <-- completa aquí
+    cursor.execute("SELECT nombre, apellido, email FROM estudiantes WHERE fecha_nacimiento > '2001-01-01'")  # <-- completa aquí
     for r in cursor.fetchall():
         print(dict(r))
     conn.close()
@@ -261,5 +261,5 @@ if __name__ == "__main__":
         crear_db()
         print("Soluciones creadas.")
     else:
-        select_01()
+        select_02()
         print("Ejercicios creados.")

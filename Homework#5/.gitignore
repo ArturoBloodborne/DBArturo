@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+
+lab/Lib/
+lab/Scripts/
+lab/pyvenv.cfg
+
+venv/
+env/
+
+db.sqlite3

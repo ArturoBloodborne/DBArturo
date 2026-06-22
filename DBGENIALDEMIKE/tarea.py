@@ -59,7 +59,7 @@ def select_04():
     """Mostrar nombre del estudiante, nombre del curso y nota (JOIN)."""
     conn = conectar()
     cursor = conn.cursor()
-    cursor.execute("")  # <-- completa aquí
+    cursor.execute("SELECT e.nombre, c.nombre, c.nota from inner join")  # <-- completa aquí
     for r in cursor.fetchall():
         print(dict(r))
     conn.close()
